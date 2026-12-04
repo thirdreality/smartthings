@@ -3,7 +3,7 @@ zigbeeManufacturer:
     deviceLabel: ThirdReality Smart Dual Plug ZP1
     manufacturer: Third Reality, Inc
     model: 3RDP01072Z
-    deviceProfileName: switch-power-energy
+    deviceProfileName: switch-power-energy-current
   - id: "Third Reality/3RSNL02043Z"
     deviceLabel: ThirdReality Multi-Function Night Light
     manufacturer: Third Reality, Inc
@@ -53,7 +53,12 @@ zigbeeManufacturer:
     deviceLabel: ThirdReality Smart Wall Outlet ZW1
     manufacturer: Third Reality, Inc
     model: 3RWP01073Z
-    deviceProfileName: switch-power-energy
+    deviceProfileName: switch-power-energy-current
+  - id: "Third Reality/3RWP2073Z"
+    deviceLabel: ThirdReality Smart Wall Outlet PZ21
+    manufacturer: Third Reality, Inc
+    model: 3RWP2073Z
+    deviceProfileName: switch-power-energy-current
   - id: Third Reality/3RSPU01080Z
     deviceLabel: ThirdReality Smart Plug UZ1
     manufacturer: Third Reality, Inc
